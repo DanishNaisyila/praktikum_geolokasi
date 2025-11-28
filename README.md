@@ -1,16 +1,28 @@
-# geo_catatan
+### NAMA  : DANISH NAISYILA AZKA
+### NIM   : 362458302098
+### KELAS : TRPL-2D
 
-A new Flutter project.
+## <h1 align="center">LAPORAN PRAKTIKUM MENGENAI GEOLOKASI, PETA DIGITAL DAN GEOCODING</h1>
+    Modul ini membahas integrasi layanan lokasi (GPS) dan peta digital dalam aplikasi Flutter. Mahasiswa akan membuat aplikasi sederhana bernama "Geo-Catatan" yang memungkinkan pengguna menandai lokasi pada peta dan menyimpan catatan terkait lokasi tersebut.
 
-## Getting Started
+### PENGERJAAN
+1. Pembuatan Proyek dan Konfigurasi
+![alt text](<assets/Screenshot 2025-11-28 192343.png>)
 
-This project is a starting point for a Flutter application.
+2. Pengaturan Izin (Permissions)
+![alt text](<assets/Screenshot 2025-11-28 192639.png>)
 
-A few resources to get you started if this is your first Flutter project:
+3. Membuat Model Data
+![alt text](<assets/Screenshot 2025-11-28 192734.png>)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+4. Implementasi Logika Utama
+[text](lib/main.dart)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+6. Hasil Untuk 
+![alt text](<assets/Screenshot 2025-11-21 200948.png>)
+
+7. Hasil Untuk Tugas
+![alt text](<assets/Screenshot 2025-11-21 204400.png>)
+
+### KESIMPULAN
+    Modul ini membuktikan bahwa integrasi geolokasi, peta digital, dan geocoding dalam Flutter memungkinkan pengembangan aplikasi berbasis lokasi yang interaktif, informatif, dan fungsional.
